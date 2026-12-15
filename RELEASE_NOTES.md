@@ -1,5 +1,74 @@
 # @mdn/browser-compat-data release notes
 
+## [v8.1.14](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.14)
+
+December 15, 2026
+
+### Removals
+
+- `api.Request.destination.speculationrules` ([#31442](https://github.com/mdn/browser-compat-data/pull/31442))
+- `api.Request.destination.text` ([#31442](https://github.com/mdn/browser-compat-data/pull/31442))
+- `css.properties.text-box.inline_elements` ([#31443](https://github.com/mdn/browser-compat-data/pull/31443))
+
+### Additions
+
+- `api.AudioWorkletGlobalScope.performance` ([#31434](https://github.com/mdn/browser-compat-data/pull/31434))
+- `api.CSSColorValue` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSColorValue.parse_static` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSHSL` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSHSL.alpha` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSHSL.CSSHSL` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSHSL.h` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSHSL.l` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSHSL.s` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSHWB` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSHWB.alpha` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSHWB.b` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSHWB.CSSHWB` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSHWB.h` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSHWB.w` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSRGB` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSRGB.alpha` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSRGB.b` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSRGB.CSSRGB` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSRGB.g` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.CSSRGB.r` ([#31374](https://github.com/mdn/browser-compat-data/pull/31374))
+- `api.IntersectionObserver.IntersectionObserver.options_delay_parameter` ([#31412](https://github.com/mdn/browser-compat-data/pull/31412))
+- `api.WebSocket.WebSocket.options_parameter` ([#31350](https://github.com/mdn/browser-compat-data/pull/31350))
+- `api.WebSocket.WebSocket.options_parameter.protocols` ([#31350](https://github.com/mdn/browser-compat-data/pull/31350))
+- `api.WebSocket.WebSocket.options_parameter.targetAddressSpace` ([#31350](https://github.com/mdn/browser-compat-data/pull/31350))
+- `api.Window.browser` ([#31242](https://github.com/mdn/browser-compat-data/pull/31242))
+- `api.WorkletPerformance` ([#31434](https://github.com/mdn/browser-compat-data/pull/31434))
+- `api.WorkletPerformance.now` ([#31434](https://github.com/mdn/browser-compat-data/pull/31434))
+- `api.XRBody` ([#31354](https://github.com/mdn/browser-compat-data/pull/31354))
+- `api.XRBody.@@iterator` ([#31354](https://github.com/mdn/browser-compat-data/pull/31354))
+- `api.XRBody.entries` ([#31354](https://github.com/mdn/browser-compat-data/pull/31354))
+- `api.XRBody.forEach` ([#31354](https://github.com/mdn/browser-compat-data/pull/31354))
+- `api.XRBody.get` ([#31354](https://github.com/mdn/browser-compat-data/pull/31354))
+- `api.XRBody.keys` ([#31354](https://github.com/mdn/browser-compat-data/pull/31354))
+- `api.XRBody.size` ([#31354](https://github.com/mdn/browser-compat-data/pull/31354))
+- `api.XRBody.values` ([#31354](https://github.com/mdn/browser-compat-data/pull/31354))
+- `api.XRBodySpace` ([#31354](https://github.com/mdn/browser-compat-data/pull/31354))
+- `api.XRBodySpace.jointName` ([#31354](https://github.com/mdn/browser-compat-data/pull/31354))
+- `api.XRFrame.body` ([#31354](https://github.com/mdn/browser-compat-data/pull/31354))
+- `api.XRGPUBinding.createCubeLayer` ([#31355](https://github.com/mdn/browser-compat-data/pull/31355))
+- `api.XRGPUBinding.createCylinderLayer` ([#31355](https://github.com/mdn/browser-compat-data/pull/31355))
+- `api.XRGPUBinding.createEquirectLayer` ([#31355](https://github.com/mdn/browser-compat-data/pull/31355))
+- `api.XRGPUBinding.createQuadLayer` ([#31355](https://github.com/mdn/browser-compat-data/pull/31355))
+- `api.XRGPUBinding.getSubImage` ([#31355](https://github.com/mdn/browser-compat-data/pull/31355))
+- `api.XRGPUBinding.usesDepthValues` ([#31355](https://github.com/mdn/browser-compat-data/pull/31355))
+- `browsers.edge.releases.162` ([#31435](https://github.com/mdn/browser-compat-data/pull/31435))
+- `css.properties.text-box.context_block` ([#31443](https://github.com/mdn/browser-compat-data/pull/31443))
+- `css.properties.text-box.context_inline` ([#31443](https://github.com/mdn/browser-compat-data/pull/31443))
+- `javascript.builtins.Promise.isPromise` ([#31348](https://github.com/mdn/browser-compat-data/pull/31348))
+
+### Statistics
+
+- 8 contributors have changed 53 files with 2,136 additions and 309 deletions in 23 commits ([`v8.1.13...v8.1.14`](https://github.com/mdn/browser-compat-data/compare/v8.1.13...v8.1.14))
+- 21,415 total features
+- 1,302 total contributors
+- 5,800 total stargazers
+
 ## [v8.1.13](https://github.com/mdn/browser-compat-data/releases/tag/v8.1.13)
 
 December 10, 2026
